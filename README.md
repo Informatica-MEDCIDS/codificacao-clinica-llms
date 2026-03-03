@@ -1,4 +1,4 @@
-# codificacao-clinica-llms
+# Clinical Coding using LLMs
 
 Automatic Clinical Coding with Large Language Models using\
 **Parallel Exploration** and **Probabilistic Tree Pruning** over ICD-10
